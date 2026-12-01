@@ -12,8 +12,30 @@ Designer & Motion Designer crafting visual identities, motion systems, and creat
 
 ### Selected Work
 
-- **[`lumix-upd-toolkit`](https://github.com/iampaulc/lumix-upd-toolkit)** — Universal zero-dependency Node.js CLI to inspect, decrypt, unpack, repack, re-sign, and decompile (Ghidra MN103S) Panasonic Lumix `UPD` Mode 2 camera firmwares across **18 verified models**.
-- **[`admin-panel-portfolio`](https://github.com/iampaulc/admin-panel-portfolio)** — Lightweight NoSQL admin panel for creative portfolios featuring a WebP media library, ethical analytics, OpenGraph generation, and Gemini AI writing.
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://github.com/iampaulc/lumix-upd-toolkit">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-lumix-dark.svg" />
+            <source media="(prefers-color-scheme: light)" srcset="./assets/repo-lumix-light.svg" />
+            <img alt="lumix-upd-toolkit" src="./assets/repo-lumix-dark.svg" width="100%" />
+          </picture>
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/iampaulc/admin-panel-portfolio">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-portfolio-dark.svg" />
+            <source media="(prefers-color-scheme: light)" srcset="./assets/repo-portfolio-light.svg" />
+            <img alt="admin-panel-portfolio" src="./assets/repo-portfolio-dark.svg" width="100%" />
+          </picture>
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
 
 <details>
   <summary><strong>Panasonic Lumix Firmware Reverse-Engineering Archive</strong> — 18 verified models &amp; full Ghidra MN103S C decompilations</summary>
@@ -48,18 +70,20 @@ Designer & Motion Designer crafting visual identities, motion systems, and creat
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=iampaulc&show_icons=true&locale=en&layout=compact&hide_border=true&bg_color=00000000&title_color=F0F6FC&text_color=8B949E" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=iampaulc&show_icons=true&locale=en&layout=compact&hide_border=true&bg_color=00000000&title_color=1F2328&text_color=57606A" />
-  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=iampaulc&show_icons=true&locale=en&layout=compact&hide_border=true&bg_color=00000000&title_color=F0F6FC&text_color=8B949E" height="165" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=iampaulc&show_icons=true&locale=en&hide_border=true&bg_color=00000000&title_color=F0F6FC&text_color=8B949E&icon_color=3B82F6&ring_color=3B82F6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=iampaulc&show_icons=true&locale=en&hide_border=true&bg_color=00000000&title_color=1F2328&text_color=57606A&icon_color=2563EB&ring_color=2563EB" />
-  <img alt="Paul C.'s GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=iampaulc&show_icons=true&locale=en&hide_border=true&bg_color=00000000&title_color=F0F6FC&text_color=8B949E&icon_color=3B82F6&ring_color=3B82F6" height="165" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=iampaulc&hide_border=true&background=00000000&ring=3B82F6&fire=3B82F6&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&stroke=30363D" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=iampaulc&hide_border=true&background=00000000&ring=2563EB&fire=2563EB&currStreakLabel=1F2328&sideLabels=57606A&currStreakNum=1F2328&sideNums=1F2328&dates=6E7781&stroke=D0D7DE" />
-  <img alt="Paul C.'s GitHub Streak" src="https://streak-stats.demolab.com?user=iampaulc&hide_border=true&background=00000000&ring=3B82F6&fire=3B82F6&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&stroke=30363D" height="165" />
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iampaulc/iampaulc/output/langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iampaulc/iampaulc/output/langs-light.svg" />
+    <img alt="Top Languages" src="https://raw.githubusercontent.com/iampaulc/iampaulc/output/langs-dark.svg" height="165" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iampaulc/iampaulc/output/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iampaulc/iampaulc/output/stats-light.svg" />
+    <img alt="Paul C.'s GitHub Stats" src="https://raw.githubusercontent.com/iampaulc/iampaulc/output/stats-dark.svg" height="165" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=iampaulc&hide_border=true&background=00000000&ring=3B82F6&fire=3B82F6&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&stroke=30363D" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=iampaulc&hide_border=true&background=00000000&ring=2563EB&fire=2563EB&currStreakLabel=1F2328&sideLabels=57606A&currStreakNum=1F2328&sideNums=1F2328&dates=6E7781&stroke=D0D7DE" />
+    <img alt="Paul C.'s GitHub Streak" src="https://streak-stats.demolab.com?user=iampaulc&hide_border=true&background=00000000&ring=3B82F6&fire=3B82F6&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&stroke=30363D" height="165" />
+  </picture>
+</div>

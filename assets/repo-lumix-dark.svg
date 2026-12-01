@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 132" width="410" height="132" role="img" aria-label="lumix-upd-toolkit">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="410" height="2.5" rx="1.25" fill="#3B82F6"/>
+  <text x="0" y="28" class="sans" font-size="18" font-weight="700" fill="#60A5FA">lumix-upd-toolkit</text>
+  <text x="410" y="28" text-anchor="end" class="mono" font-size="11" fill="#8B949E">JavaScript · 18 models</text>
+  <text x="0" y="56" class="sans" font-size="13" fill="#8B949E">Universal zero-dependency CLI to inspect, decrypt, unpack,</text>
+  <text x="0" y="75" class="sans" font-size="13" fill="#8B949E">repack, re-sign &amp; decompile Panasonic Lumix firmwares.</text>
+  <line x1="0" y1="96" x2="410" y2="96" stroke="#21262D" stroke-width="1"/>
+  <text x="0" y="116" class="mono" font-size="11" fill="#6E7681">Node.js · MN103S · Ghidra · MT19937</text>
+</svg>

@@ -27,6 +27,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Generate GitHub Stats & Top Languages SVGs
+        run: node .github/scripts/gen-stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_OWNER: ${{ github.repository_owner }}
+          OUT_DIR: dist
+
       - name: Push generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
