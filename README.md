@@ -36,16 +36,17 @@
 
 <!-- LUMIX_ARCHIVE_START -->
 <details>
-  <summary><strong>Panasonic Lumix Firmware Reverse-Engineering Archive</strong> — 23 verified models (+ 3 partial `encMode=3`) &amp; full Ghidra MN103S C decompilations</summary>
+  <summary><strong>Panasonic Lumix Firmware Reverse-Engineering Archive</strong> — 30 verified models (+ 3 partial `encMode=3`) &amp; full Ghidra MN103S C decompilations</summary>
   <br />
 
   | Series | Models &amp; Repositories |
   | :--- | :--- |
-  | **Micro Four Thirds (G / GF / GH / GX)** | [DMC-GH2](https://github.com/iampaulc/lumix-gh2-firmware-tools) · [DMC-GF2](https://github.com/iampaulc/lumix-gf2-firmware-tools) · [DMC-GF3](https://github.com/iampaulc/lumix-gf3-firmware-tools) · [DMC-G3](https://github.com/iampaulc/lumix-g3-firmware-tools) · [DMC-GX1](https://github.com/iampaulc/lumix-gx1-firmware-tools) |
-  | **Travel Zoom (TZ / ZS)** | [DMC-TZ6 / DMC-ZS1](https://github.com/iampaulc/lumix-tz6-firmware-tools) · [DMC-TZ10 / DMC-ZS7](https://github.com/iampaulc/lumix-tz10-firmware-tools) · [DMC-TZ7 / DMC-ZS3](https://github.com/iampaulc/lumix-tz7-firmware-tools) · [DMC-TZ8 / DMC-ZS5](https://github.com/iampaulc/lumix-tz8-firmware-tools) · [DMC-TZ20 / DMC-ZS10](https://github.com/iampaulc/lumix-tz20-firmware-tools) |
-  | **Enthusiast &amp; Bridge (LX / FZ)** | [DMC-FZ45 / DMC-FZ40](https://github.com/iampaulc/lumix-fz45-firmware-tools) · [DMC-LX3](https://github.com/iampaulc/lumix-lx3-firmware-tools) · [DMC-LX5](https://github.com/iampaulc/lumix-lx5-firmware-tools) · [DMC-FZ100](https://github.com/iampaulc/lumix-fz100-firmware-tools) |
+  | **Micro Four Thirds (G / GF / GH / GX)** | [DMC-GH2](https://github.com/iampaulc/lumix-gh2-firmware-tools) · [DMC-GF2](https://github.com/iampaulc/lumix-gf2-firmware-tools) · [DMC-GF3](https://github.com/iampaulc/lumix-gf3-firmware-tools) · [DMC-G3](https://github.com/iampaulc/lumix-g3-firmware-tools) · [DMC-GX1](https://github.com/iampaulc/lumix-gx1-firmware-tools) · [DMC-G1](https://github.com/iampaulc/lumix-g1-firmware-tools) · [DMC-G2](https://github.com/iampaulc/lumix-g2-firmware-tools) · [DMC-GF1](https://github.com/iampaulc/lumix-gf1-firmware-tools) · [DMC-GH1](https://github.com/iampaulc/lumix-gh1-firmware-tools) |
+  | **Travel Zoom (TZ / ZS)** | [DMC-TZ6 / DMC-ZS1](https://github.com/iampaulc/lumix-tz6-firmware-tools) · [DMC-TZ7 / DMC-ZS3](https://github.com/iampaulc/lumix-tz7-firmware-tools) · [DMC-TZ8 / DMC-ZS5](https://github.com/iampaulc/lumix-tz8-firmware-tools) · [DMC-TZ10 / DMC-ZS7](https://github.com/iampaulc/lumix-tz10-firmware-tools) · [DMC-TZ20 / DMC-ZS10](https://github.com/iampaulc/lumix-tz20-firmware-tools) |
+  | **Enthusiast &amp; Bridge (LX / FZ)** | [DMC-LX3](https://github.com/iampaulc/lumix-lx3-firmware-tools) · [DMC-LX5](https://github.com/iampaulc/lumix-lx5-firmware-tools) · [DMC-FZ45 / DMC-FZ40](https://github.com/iampaulc/lumix-fz45-firmware-tools) · [DMC-FZ100](https://github.com/iampaulc/lumix-fz100-firmware-tools) |
   | **Rugged (FT / TS)** | [DMC-FT1 / DMC-TS1](https://github.com/iampaulc/lumix-ft1-firmware-tools) · [DMC-FT2 / DMC-TS2](https://github.com/iampaulc/lumix-ft2-firmware-tools) · [DMC-FT3 / DMC-TS3](https://github.com/iampaulc/lumix-ft3-firmware-tools) |
-  | **Compact (FS / FX / ZX)** | [DMC-FX40 / DMC-FX48](https://github.com/iampaulc/lumix-fx40-firmware-tools) · [DMC-FX550 / DMC-FX580](https://github.com/iampaulc/lumix-fx550-firmware-tools) · [DMC-FS7](https://github.com/iampaulc/lumix-fs7-firmware-tools) · [DMC-FS15](https://github.com/iampaulc/lumix-fs15-firmware-tools) · [DMC-FS25](https://github.com/iampaulc/lumix-fs25-firmware-tools) · [DMC-ZX3 / DMC-ZR3](https://github.com/iampaulc/lumix-zx3-firmware-tools) |
+  | **Compact (FS / FX / ZX)** | [DMC-FS7](https://github.com/iampaulc/lumix-fs7-firmware-tools) · [DMC-FS15](https://github.com/iampaulc/lumix-fs15-firmware-tools) · [DMC-FS25](https://github.com/iampaulc/lumix-fs25-firmware-tools) · [DMC-FX40 / DMC-FX48](https://github.com/iampaulc/lumix-fx40-firmware-tools) · [DMC-FX550 / DMC-FX580](https://github.com/iampaulc/lumix-fx550-firmware-tools) · [DMC-ZX3 / DMC-ZR3](https://github.com/iampaulc/lumix-zx3-firmware-tools) |
+  | **Leica (Rebadged Venus Engine)** | [Leica D-Lux 4](https://github.com/iampaulc/lumix-dlux4-firmware-tools) · [Leica D-Lux 5](https://github.com/iampaulc/lumix-dlux5-firmware-tools) · [Leica V-Lux 20](https://github.com/iampaulc/lumix-vlux20-firmware-tools) |
   | **Partial `encMode=3` *(Read-only, No CFW)*** | DMC-LF1 · DMC-ZS60 / DMC-TZ80 / TZ81 / TZ82 · DMC-SZ9 |
 
 </details>

@@ -45,6 +45,7 @@ const groups = [
   { label: 'Enthusiast &amp; Bridge (LX / FZ)', test: n => /^DMC-(LX|FZ)/i.test(n), items: [] },
   { label: 'Rugged (FT / TS)', test: n => /^DMC-(FT|TS)/i.test(n), items: [] },
   { label: 'Compact (FS / FX / ZX)', test: n => /^DMC-(FS|FX|ZX)/i.test(n), items: [] },
+  { label: 'Leica (Rebadged Venus Engine)', test: n => /^Leica/i.test(n), items: [] },
   { label: 'Other / Rebadged', test: () => true, items: [] },
 ];
 
