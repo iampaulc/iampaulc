@@ -13,11 +13,11 @@
   <table>
     <tr>
       <td width="50%" align="center">
-        <a href="https://github.com/iampaulc/lumix-upd-toolkit">
+        <a href="https://github.com/iampaulc/open-camera-firmware">
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-lumix-dark.svg" />
             <source media="(prefers-color-scheme: light)" srcset="./assets/repo-lumix-light.svg" />
-            <img alt="lumix-upd-toolkit" src="./assets/repo-lumix-dark.svg" width="100%" />
+            <img alt="open-camera-firmware" src="./assets/repo-lumix-dark.svg" width="100%" />
           </picture>
         </a>
       </td>
