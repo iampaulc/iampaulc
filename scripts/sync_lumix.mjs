@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const SOURCE_URL = 'https://raw.githubusercontent.com/iampaulc/lumix-upd-toolkit/main/README.md';
+const SOURCE_URL = 'https://raw.githubusercontent.com/iampaulc/open-camera-firmware/main/README.md';
 const README_PATH = path.resolve(process.cwd(), 'README.md');
 const START_MARKER = '<!-- LUMIX_ARCHIVE_START -->';
 const END_MARKER = '<!-- LUMIX_ARCHIVE_END -->';
