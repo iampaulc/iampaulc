@@ -12,7 +12,7 @@ if (!res.ok) throw new Error(`Failed to fetch ${SOURCE_URL}: HTTP ${res.status}`
 const src = await res.text();
 
 // Parse Verified Camera Compatibility table rows
-const verifiedSection = src.split('## Verified Camera Compatibility')[1]?.split('---')[0] || '';
+const verifiedSection = (src.split('## Verified Camera Compatibility')[1] || '').split(/\r?\n---\r?\n/)[0];
 const verified = [];
 for (const line of verifiedSection.split(/\r?\n/)) {
   if (!line.startsWith('| **DMC-') && !line.startsWith('| **Leica')) continue;
@@ -25,7 +25,7 @@ for (const line of verifiedSection.split(/\r?\n/)) {
 }
 
 // Parse Partial Support encMode=3 table rows
-const partialSection = src.split('### Partial Support')[1]?.split('---')[0] || '';
+const partialSection = (src.split('### Partial Support')[1] || '').split(/\r?\n---\r?\n/)[0];
 const partial = [];
 for (const line of partialSection.split(/\r?\n/)) {
   if (!line.startsWith('| **')) continue;
