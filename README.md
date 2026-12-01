@@ -1,12 +1,9 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-blue-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-blue-light.svg" />
-  <img alt="Paul C. — Designer &amp; Motion Designer" src="./assets/banner-blue-dark.svg" width="100%" />
-</picture>
+<h1 align="center">Hi 👋, I'm Paul C.</h1>
+<h3 align="center">Designer &amp; Motion Designer from 🇫🇷 France</h3>
 
-Designer & Motion Designer crafting visual identities, motion systems, and creative web tools.
-
-🌐 **[paul-c.fr](https://paul-c.fr)** · 📍 **France**
+<p align="center">
+  <a href="https://paul-c.fr"><strong>paul-c.fr</strong></a>
+</p>
 
 ---
 
