@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 172" width="416" height="172" role="img" aria-label="lumix-upd-toolkit">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="414" height="170" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <rect x="1" y="1" width="414" height="3" rx="1.5" fill="#FF6B4A" opacity="0.85"/>
+
+  <text x="22" y="30" class="mono" font-size="10" fill="#FF8B70" letter-spacing="1.4">01 // REVERSE ENGINEERING</text>
+  <text x="394" y="30" text-anchor="end" class="mono" font-size="10.5" fill="#8B949E">↗</text>
+
+  <text x="22" y="60" class="sans" font-size="20" font-weight="700" fill="#F0F6FC" letter-spacing="-0.4">lumix-upd-toolkit</text>
+  <text x="22" y="84" class="sans" font-size="12.5" fill="#8B949E">Universal zero-dependency CLI to decrypt, unpack,</text>
+  <text x="22" y="102" class="sans" font-size="12.5" fill="#8B949E">re-sign &amp; decompile 18 Lumix camera firmwares.</text>
+
+  <line x1="22" y1="122" x2="394" y2="122" stroke="#21262D" stroke-width="1"/>
+
+  <g transform="translate(22, 134)">
+    <rect x="0" y="0" width="66" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+    <text x="33" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#C9D1D9">Node.js</text>
+
+    <rect x="74" y="0" width="66" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+    <text x="107" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#C9D1D9">MN103S</text>
+
+    <rect x="148" y="0" width="62" height="22" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+    <text x="179" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#C9D1D9">Ghidra</text>
+
+    <text x="372" y="14.5" text-anchor="end" class="mono" font-size="10" fill="#8B949E">18 models · 180k+ fns</text>
+  </g>
+</svg>

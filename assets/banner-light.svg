@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 240" width="850" height="240" role="img" aria-label="Paul C. — Designer, Motion Designer &amp; Reverse Engineer">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .dot-pulse { animation: pulse 2.6s ease-in-out infinite; }
+      .orbit { transform-origin: 705px 124px; animation: spinSlow 42s linear infinite; }
+    </style>
+    <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EAEEF2" stroke-width="0.75"/>
+    </pattern>
+    <radialGradient id="glow-light" cx="82%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E54826" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#E54826" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer card -->
+  <rect x="1" y="1" width="848" height="238" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+  <rect x="2" y="2" width="846" height="236" rx="13" fill="url(#grid-light)" opacity="0.85"/>
+  <rect x="2" y="2" width="846" height="236" rx="13" fill="url(#glow-light)"/>
+
+  <!-- Editorial top bar -->
+  <line x1="36" y1="48" x2="814" y2="48" stroke="#E5E9EF" stroke-width="1"/>
+  <circle cx="42" cy="27" r="3.5" fill="#E54826" class="dot-pulse"/>
+  <text x="56" y="31" class="mono" font-size="10.5" fill="#57606A" letter-spacing="1.8">IAMPAULC // STUDIO &amp; LAB</text>
+  <text x="814" y="31" text-anchor="end" class="mono" font-size="10.5" fill="#6E7781" letter-spacing="1.4">FRANCE · 48°N</text>
+
+  <!-- Left editorial headline -->
+  <text x="36" y="114" class="sans" font-size="44" font-weight="700" fill="#1F2328" letter-spacing="-1.4">Paul C.</text>
+  <text x="38" y="146" class="sans" font-size="16" font-weight="400" fill="#57606A" letter-spacing="-0.1">
+    Designer, Motion Designer &amp; <tspan fill="#1F2328" font-weight="600">Camera Firmware Reverse Engineer</tspan>
+  </text>
+
+  <!-- Bottom metadata pills -->
+  <g transform="translate(36, 174)">
+    <rect x="0" y="0" width="128" height="28" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="64" y="18" text-anchor="middle" class="mono" font-size="10.5" fill="#24292F" letter-spacing="0.6">VISUAL DESIGN</text>
+
+    <rect x="138" y="0" width="128" height="28" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="202" y="18" text-anchor="middle" class="mono" font-size="10.5" fill="#24292F" letter-spacing="0.6">MOTION &amp; WEB</text>
+
+    <rect x="276" y="0" width="154" height="28" rx="6" fill="#FFF5F2" stroke="#E54826" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="353" y="18" text-anchor="middle" class="mono" font-size="10.5" fill="#C93718" letter-spacing="0.6">MN103S / LUMIX RE</text>
+  </g>
+
+  <!-- Right geometric motif: Camera lens aperture + Motion Bezier curve -->
+  <g>
+    <!-- Crosshairs -->
+    <line x1="705" y1="62" x2="705" y2="186" stroke="#D0D7DE" stroke-width="0.8" stroke-dasharray="3 4"/>
+    <line x1="635" y1="124" x2="775" y2="124" stroke="#D0D7DE" stroke-width="0.8" stroke-dasharray="3 4"/>
+
+    <!-- Outer dashed dial -->
+    <g class="orbit">
+      <circle cx="705" cy="124" r="56" fill="none" stroke="#C8D1DA" stroke-width="1" stroke-dasharray="2 6"/>
+      <circle cx="705" cy="68" r="2.5" fill="#E54826"/>
+      <circle cx="705" cy="180" r="2" fill="#57606A"/>
+    </g>
+
+    <!-- Lens rings -->
+    <circle cx="705" cy="124" r="42" fill="#FFFFFF" fill-opacity="0.78" stroke="#D0D7DE" stroke-width="1.2"/>
+    <circle cx="705" cy="124" r="24" fill="none" stroke="#B4BEC8" stroke-width="1"/>
+
+    <!-- Motion Bezier curve passing through the aperture -->
+    <path d="M 652 156 C 680 156, 686 92, 705 124 C 724 156, 730 92, 758 92" fill="none" stroke="#E54826" stroke-width="2" stroke-linecap="round"/>
+    <!-- Keyframe diamonds -->
+    <rect x="649" y="153" width="6" height="6" transform="rotate(45 652 156)" fill="#1F2328"/>
+    <rect x="702" y="121" width="6" height="6" transform="rotate(45 705 124)" fill="#E54826"/>
+    <rect x="755" y="89" width="6" height="6" transform="rotate(45 758 92)" fill="#1F2328"/>
+
+    <!-- Technical label under motif -->
+    <text x="705" y="206" text-anchor="middle" class="mono" font-size="9.5" fill="#6E7781" letter-spacing="1.4">0x77880000 · 60FPS</text>
+  </g>
+</svg>
