@@ -1,10 +1,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Paul C. — Designer, Motion Designer &amp; Lumix Firmware Reverse Engineer" src="./assets/banner-dark.svg" width="100%" />
+  <img alt="Paul C. — Designer &amp; Motion Designer" src="./assets/banner-dark.svg" width="100%" />
 </picture>
 
-Crafting visual identities, motion systems, and creative web tools by day — decrypting & decompiling **Panasonic Lumix** camera firmwares by night.
+Designer & Motion Designer crafting visual identities, motion systems, and creative web tools.
 
 🌐 **[paul-c.fr](https://paul-c.fr)** · 📍 **France**
 
@@ -49,12 +49,17 @@ Crafting visual identities, motion systems, and creative web tools by day — de
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=iampaulc&show_icons=true&hide_border=true&bg_color=00000000&title_color=F0F6FC&text_color=8B949E&icon_color=38BDF8&ring_color=38BDF8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=iampaulc&show_icons=true&hide_border=true&bg_color=00000000&title_color=1F2328&text_color=57606A&icon_color=0284C7&ring_color=0284C7" />
-  <img alt="Paul C.'s GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=iampaulc&show_icons=true&hide_border=true&bg_color=00000000&title_color=F0F6FC&text_color=8B949E&icon_color=38BDF8&ring_color=38BDF8" height="165" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=iampaulc&show_icons=true&locale=en&layout=compact&hide_border=true&bg_color=00000000&title_color=F0F6FC&text_color=8B949E" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=iampaulc&show_icons=true&locale=en&layout=compact&hide_border=true&bg_color=00000000&title_color=1F2328&text_color=57606A" />
+  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=iampaulc&show_icons=true&locale=en&layout=compact&hide_border=true&bg_color=00000000&title_color=F0F6FC&text_color=8B949E" height="165" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=iampaulc&hide_border=true&background=00000000&ring=38BDF8&fire=38BDF8&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&stroke=30363D" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=iampaulc&hide_border=true&background=00000000&ring=0284C7&fire=0284C7&currStreakLabel=1F2328&sideLabels=57606A&currStreakNum=1F2328&sideNums=1F2328&dates=6E7781&stroke=D0D7DE" />
-  <img alt="Paul C.'s GitHub Streak" src="https://streak-stats.demolab.com?user=iampaulc&hide_border=true&background=00000000&ring=38BDF8&fire=38BDF8&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&stroke=30363D" height="165" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=iampaulc&show_icons=true&locale=en&hide_border=true&bg_color=00000000&title_color=F0F6FC&text_color=8B949E&icon_color=3B82F6&ring_color=3B82F6" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=iampaulc&show_icons=true&locale=en&hide_border=true&bg_color=00000000&title_color=1F2328&text_color=57606A&icon_color=2563EB&ring_color=2563EB" />
+  <img alt="Paul C.'s GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=iampaulc&show_icons=true&locale=en&hide_border=true&bg_color=00000000&title_color=F0F6FC&text_color=8B949E&icon_color=3B82F6&ring_color=3B82F6" height="165" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=iampaulc&hide_border=true&background=00000000&ring=3B82F6&fire=3B82F6&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&stroke=30363D" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=iampaulc&hide_border=true&background=00000000&ring=2563EB&fire=2563EB&currStreakLabel=1F2328&sideLabels=57606A&currStreakNum=1F2328&sideNums=1F2328&dates=6E7781&stroke=D0D7DE" />
+  <img alt="Paul C.'s GitHub Streak" src="https://streak-stats.demolab.com?user=iampaulc&hide_border=true&background=00000000&ring=3B82F6&fire=3B82F6&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681&stroke=30363D" height="165" />
 </picture>
