@@ -36,7 +36,7 @@
 
 <!-- LUMIX_ARCHIVE_START -->
 <details>
-  <summary><strong>Panasonic Lumix Firmware Reverse-Engineering Archive</strong> — 42 verified models (+ 3 partial `encMode=3`) &amp; full Ghidra MN103S C decompilations</summary>
+  <summary><strong>Panasonic Lumix Firmware Reverse-Engineering Archive</strong> — 42 verified models &amp; full Ghidra MN103S C decompilations</summary>
   <br />
 
   | Series | Models &amp; Repositories |
@@ -48,7 +48,6 @@
   | **Compact (FS / FX / ZX)** | [DMC-FS7](https://github.com/iampaulc/lumix-fs7-firmware-tools) · [DMC-FS15](https://github.com/iampaulc/lumix-fs15-firmware-tools) · [DMC-FS25](https://github.com/iampaulc/lumix-fs25-firmware-tools) · [DMC-FX40 / DMC-FX48](https://github.com/iampaulc/lumix-fx40-firmware-tools) · [DMC-FX550 / DMC-FX580](https://github.com/iampaulc/lumix-fx550-firmware-tools) · [DMC-ZX3 / DMC-ZR3](https://github.com/iampaulc/lumix-zx3-firmware-tools) · [DMC-FS4](https://github.com/iampaulc/lumix-fs4-firmware-tools) · [DMC-FS6](https://github.com/iampaulc/lumix-fs6-firmware-tools) · [DMC-FS42](https://github.com/iampaulc/lumix-fs42-firmware-tools) · [DMC-FS62](https://github.com/iampaulc/lumix-fs62-firmware-tools) · [DMC-FX70](https://github.com/iampaulc/lumix-fx70-firmware-tools) · [DMC-FX700](https://github.com/iampaulc/lumix-fx700-firmware-tools) |
   | **Leica (Rebadged Venus Engine)** | [Leica D-Lux 4](https://github.com/iampaulc/lumix-dlux4-firmware-tools) · [Leica D-Lux 5](https://github.com/iampaulc/lumix-dlux5-firmware-tools) · [Leica V-Lux 20](https://github.com/iampaulc/lumix-vlux20-firmware-tools) |
   | **Other / Rebadged** | [DMC-FH22 / DMC-FS33](https://github.com/iampaulc/lumix-fh22-firmware-tools) · [DMC-FP1](https://github.com/iampaulc/lumix-fp1-firmware-tools) · [DMC-FP2](https://github.com/iampaulc/lumix-fp2-firmware-tools) · [DMC-FP3](https://github.com/iampaulc/lumix-fp3-firmware-tools) · [DMC-LS85](https://github.com/iampaulc/lumix-ls85-firmware-tools) · [DMC-S1 / DMC-S3](https://github.com/iampaulc/lumix-s1-firmware-tools) |
-  | **Partial `encMode=3` *(Read-only, No CFW)*** | DMC-LF1 · DMC-ZS60 / DMC-TZ80 / TZ81 / TZ82 · DMC-SZ9 |
 
 </details>
 <!-- LUMIX_ARCHIVE_END -->
