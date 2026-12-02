@@ -15,11 +15,13 @@ const src = await res.text();
 const verifiedSection = (src.split('## Verified Camera Compatibility')[1] || '').split(/\r?\n---\r?\n/)[0];
 const verified = [];
 for (const line of verifiedSection.split(/\r?\n/)) {
-  if (!line.startsWith('| **DMC-') && !line.startsWith('| **Leica')) continue;
+  if (!line.startsWith('| **')) continue;
   const cols = line.split('|').map(c => c.trim()).filter(Boolean);
-  if (cols.length < 7) continue;
+  if (cols.length < 5) continue;
   const rawName = cols[0].replace(/\*\*/g, '').replace(/\*\(.*?\)\*/g, '').trim();
-  const repoMatch = cols[6].match(/\[([^\]]+)\]\((https?:\/\/[^\)]+)\)/);
+  const repoCol = cols.find(c => /\[[^\]]+-firmware-tools\]\(https?:\/\/[^\)]+\)/.test(c));
+  if (!repoCol) continue;
+  const repoMatch = repoCol.match(/\[([^\]]+)\]\((https?:\/\/[^\)]+)\)/);
   if (!repoMatch) continue;
   verified.push({ name: rawName, repoName: repoMatch[1], url: repoMatch[2] });
 }
@@ -46,11 +48,12 @@ const groups = [
   { label: 'Rugged (FT / TS)', test: n => /^DMC-(FT|TS)/i.test(n), items: [] },
   { label: 'Compact (FS / FX / ZX)', test: n => /^DMC-(FS|FX|ZX)/i.test(n), items: [] },
   { label: 'Leica (Rebadged Venus Engine)', test: n => /^Leica/i.test(n), items: [] },
+  { label: 'Fujifilm (.DAT / Method-4 LZSS &amp; LENGTH=)', test: (n, u) => u.includes('fujifilm-'), items: [] },
   { label: 'Other / Rebadged', test: () => true, items: [] },
 ];
 
 for (const m of verified) {
-  const g = groups.find(gr => gr.test(m.name));
+  const g = groups.find(gr => gr.test(m.name, m.url));
   g.items.push(`[${m.name}](${m.url})`);
 }
 
@@ -63,13 +66,13 @@ if (partial.length > 0) {
 }
 
 const summarySuffix = partial.length > 0
-  ? `${verified.length} verified models (+ ${partial.length} partial \`encMode=3\`) &amp; full Ghidra MN103S C decompilations`
-  : `${verified.length} verified models &amp; full Ghidra MN103S C decompilations`;
+  ? `${verified.length} verified models (+ ${partial.length} partial \`encMode=3\`) &amp; full Ghidra C decompilations`
+  : `${verified.length} verified models &amp; full Ghidra C decompilations`;
 
 const block = [
   START_MARKER,
   '<details>',
-  `  <summary><strong>Panasonic Lumix Firmware Reverse-Engineering Archive</strong> — ${summarySuffix}</summary>`,
+  `  <summary><strong>Open Camera Firmware Reverse-Engineering Archive</strong> — ${summarySuffix}</summary>`,
   '  <br />',
   '',
   '  | Series | Models &amp; Repositories |',
