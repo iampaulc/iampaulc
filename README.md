@@ -36,7 +36,7 @@
 
 <!-- LUMIX_ARCHIVE_START -->
 <details>
-  <summary><strong>Open Camera Firmware Reverse-Engineering Archive</strong> — 126 verified models (Lumix, Leica, Fujifilm, Nikon) &amp; full Ghidra C decompilations</summary>
+  <summary><strong>Open Camera Firmware Reverse-Engineering Archive</strong> — 99 verified models &amp; full Ghidra C decompilations</summary>
   <br />
 
   | Series | Models &amp; Repositories |
