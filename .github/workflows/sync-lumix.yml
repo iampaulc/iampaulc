@@ -22,8 +22,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet README.md; then
-            git add README.md
-            git commit -m "chore: auto-sync Lumix compatibility table from lumix-upd-toolkit"
+          if ! git diff --quiet README.md assets/repo-lumix-dark.svg assets/repo-lumix-light.svg; then
+            git add README.md assets/repo-lumix-dark.svg assets/repo-lumix-light.svg
+            git commit -m "chore: auto-sync Lumix compatibility table from open-camera-firmware"
             git push
           fi
