@@ -7,9 +7,9 @@
   </defs>
   <rect x="0" y="0" width="410" height="2.5" rx="1.25" fill="#2563EB"/>
   <text x="0" y="28" class="sans" font-size="18" font-weight="700" fill="#2563EB">open-camera-firmware</text>
-  <text x="410" y="28" text-anchor="end" class="mono" font-size="11" fill="#57606A">JavaScript · 211 models</text>
+  <text x="410" y="28" text-anchor="end" class="mono" font-size="11" fill="#57606A">JavaScript · 212 models</text>
   <text x="0" y="56" class="sans" font-size="13" fill="#57606A">Universal zero-dependency CLI to inspect, decrypt, unpack,</text>
-  <text x="0" y="75" class="sans" font-size="13" fill="#57606A">repack, re-sign &amp; decompile Lumix, Leica, Fujifilm &amp; Nikon firmwares (211 models · 107 CFW).</text>
+  <text x="0" y="75" class="sans" font-size="13" fill="#57606A">repack, re-sign &amp; decompile Lumix, Leica, Fujifilm &amp; Nikon firmwares (212 models · 108 CFW).</text>
   <line x1="0" y1="96" x2="410" y2="96" stroke="#E5E9EF" stroke-width="1"/>
   <text x="0" y="116" class="mono" font-size="11" fill="#6E7781">Node.js · MN103S · Ghidra · MT19937 · AES-128 · LZSS</text>
 </svg>
