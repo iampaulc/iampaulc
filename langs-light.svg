@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 175" width="380" height="175" role="img" aria-label="Top Languages">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="380" height="2.5" rx="1.25" fill="#2563EB"/>
+  <text x="16" y="26" class="sans" font-size="15" font-weight="600" fill="#1F2328">Top Languages</text>
+  <line x1="16" y1="36" x2="364" y2="36" stroke="#E5E9EF" stroke-width="1"/>
+  <rect x="16.0" y="48" width="347.7" height="8" rx="2" fill="#555555"/><rect x="363.7" y="48" width="4.0" height="8" rx="2" fill="#f1e05a"/><rect x="367.7" y="48" width="4.0" height="8" rx="2" fill="#4F5D95"/><rect x="371.7" y="48" width="4.0" height="8" rx="2" fill="#663399"/><rect x="375.7" y="48" width="4.0" height="8" rx="2" fill="#e34c26"/><rect x="379.7" y="48" width="4.0" height="8" rx="2" fill="#878787"/>
+  
+    <circle cx="21" cy="80" r="4.5" fill="#555555"/>
+    <text x="32" y="84" class="sans" font-size="12.5" fill="#24292F">C <tspan fill="#57606A" class="mono" font-size="11">99.9%</tspan></text>
+    <circle cx="205" cy="80" r="4.5" fill="#f1e05a"/>
+    <text x="216" y="84" class="sans" font-size="12.5" fill="#24292F">JavaScript <tspan fill="#57606A" class="mono" font-size="11">0.1%</tspan></text>
+    <circle cx="21" cy="108" r="4.5" fill="#4F5D95"/>
+    <text x="32" y="112" class="sans" font-size="12.5" fill="#24292F">PHP <tspan fill="#57606A" class="mono" font-size="11">0.0%</tspan></text>
+    <circle cx="205" cy="108" r="4.5" fill="#663399"/>
+    <text x="216" y="112" class="sans" font-size="12.5" fill="#24292F">CSS <tspan fill="#57606A" class="mono" font-size="11">0.0%</tspan></text>
+    <circle cx="21" cy="136" r="4.5" fill="#e34c26"/>
+    <text x="32" y="140" class="sans" font-size="12.5" fill="#24292F">HTML <tspan fill="#57606A" class="mono" font-size="11">0.0%</tspan></text>
+    <circle cx="205" cy="136" r="4.5" fill="#878787"/>
+    <text x="216" y="140" class="sans" font-size="12.5" fill="#24292F">Hack <tspan fill="#57606A" class="mono" font-size="11">0.0%</tspan></text>
+</svg>

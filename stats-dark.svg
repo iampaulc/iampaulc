@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 175" width="380" height="175" role="img" aria-label="GitHub Stats">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="380" height="2.5" rx="1.25" fill="#3B82F6"/>
+  <text x="16" y="26" class="sans" font-size="15" font-weight="600" fill="#F0F6FC">GitHub Stats</text>
+  <line x1="16" y1="36" x2="364" y2="36" stroke="#21262D" stroke-width="1"/>
+  
+    <text x="16" y="58" class="sans" font-size="13" fill="#8B949E">Total Stars</text>
+    <text x="364" y="58" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#E6EDF3">119</text>
+    <text x="16" y="82" class="sans" font-size="13" fill="#8B949E">Commits (this year)</text>
+    <text x="364" y="82" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#E6EDF3">718</text>
+    <text x="16" y="106" class="sans" font-size="13" fill="#8B949E">Pull Requests</text>
+    <text x="364" y="106" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#E6EDF3">0</text>
+    <text x="16" y="130" class="sans" font-size="13" fill="#8B949E">Public & Private Repos</text>
+    <text x="364" y="130" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#E6EDF3">217</text>
+    <text x="16" y="154" class="sans" font-size="13" fill="#8B949E">Followers</text>
+    <text x="364" y="154" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#E6EDF3">10</text>
+</svg>
